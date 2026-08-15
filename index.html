@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Vault</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+
+    <!-- ACCESS SCREEN -->
+    <section id="loginScreen" class="screen">
+      <div class="vault-card">
+        <div class="topbar">
+          <span>ACCESS NODE // PRIVATE</span>
+          <span id="clock">00:00:00 PM</span>
+        </div>
+
+        <div class="vault-content">
+          <h1>SECURE VAULT</h1>
+
+          <div class="terminal">
+            <div>[BOOT] initializing secure channel...</div>
+            <div>[INFO] intrusion countermeasures: ARMED</div>
+            <div>[INFO] access logging enabled</div>
+            <div>[READY] awaiting clearance code</div>
+          </div>
+
+          <input
+            id="codeInput"
+            class="code-input"
+            type="password"
+            inputmode="numeric"
+            maxlength="4"
+            autocomplete="off"
+            aria-label="Access code"
+          />
+
+          <button id="enterButton">ENTER</button>
+          <div id="error" class="error">INVALID CLEARANCE CODE</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VAULT CONTENT -->
+    <section id="vaultScreen" class="screen hidden">
+      <div class="vault-card content-card">
+        <div class="topbar">
+          <span>ACCESS NODE // PRIVATE</span>
+          <span id="contentClock">00:00:00 PM</span>
+        </div>
+
+        <div class="live-row">
+          <span class="live-pill"><span class="live-dot"></span> LIVE</span>
+          <span id="elapsed">00:00:00</span>
+        </div>
+
+        <!-- GREEN SCREEN AREA FOR YOUR EDITOR -->
+        <div class="green-screen" aria-label="Green screen placeholder"></div>
+
+        <div class="post-info">
+          <div class="post-title">
+            <span class="status-dot"></span>
+            <strong>secret dont share</strong>
+            <span class="emoji">🤫</span>
+          </div>
+          <div class="post-description">secret camera</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
